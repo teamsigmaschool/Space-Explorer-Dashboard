@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Explorer Dashboard</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-dark text-white">
+    <div class="container-fluid min-vh-100 bg-dark">
+      <!-- Header Section -->
+      <div class="container-fluid py-5 text-center">
+        <h1 class="display-3 fw-bold text-light mb-3">🚀 SPACE EXPLORER</h1>
+        <p class="fs-4 text-info d-none d-md-block">
+          Mission Control • Stardate 2025.09.26
+        </p>
+      </div>
+      <div class="container py-5">
+        <!-- Ship Status Section -->
+        <div class="row text-center mb-5">
+          <h2 class="h2 text-white mb-4">🛸 SHIP STATUS</h2>
+          <p class="fs-5 text-success text-bold mb-4">
+            All Systems Operational
+          </p>
+        </div>
+        <!-- System Controls -->
+        <div class="row mb-5">
+          <!-- Fuel -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="text-center p-4 bg-light rounded">
+              <h3 class="text-warning fw-bold mb-3">⛽ FUEL RESERVES</h3>
+              <p class="text-dark mb-2">Antimatter Containment: STABLE</p>
+              <p class="text-warning fs-5 fw-bold mb-3">Current Level: 80%</p>
+              <div class="progress mb-3">
+                <div class="progress-bar bg-warning" style="width: 80%"></div>
+              </div>
+              <button class="btn btn-warning btn-lg">⛽ INITIATE REFUEL</button>
+            </div>
+          </div>
+          <!-- Shields -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="text-center p-4 bg-light rounded">
+              <h3 class="text-info fw-bold mb-3">🛡️ DEFLECTOR SHIELDS</h3>
+              <p class="text-dark mb-2">Plasma Field Status: ACTIVE</p>
+              <p class="text-info fs-5 fw-bold mb-3">Shield Strength: 65%</p>
+              <div class="progress mb-3">
+                <div class="progress-bar bg-info" style="width: 65%"></div>
+              </div>
+              <button class="btn btn-info btn-lg">🛡️ REPAIR SHIELDS</button>
+            </div>
+          </div>
+          <!-- Warp Drive -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="text-center p-4 bg-light rounded">
+              <h3 class="text-primary fw-bold mb-3">⚡ WARP DRIVE</h3>
+              <p class="text-dark mb-2">FTL Propulsion: READY</p>
+              <p class="text-success fs-5 fw-bold mb-2">Status: ONLINE</p>
+              <p class="text-dark mb-3">Max Warp Factor: 9.975</p>
+              <button class="btn btn-primary btn-lg">⚡ ENGAGE WARP</button>
+            </div>
+          </div>
+        </div>
+        <!-- Missions Section -->
+        <div class="row text-center mb-4">
+          <h2 class="h2 text-white mb-3">🎯 AVAILABLE MISSIONS</h2>
+          <p class="text-light fs-5">Select your next exploration objective</p>
+        </div>
+        <!-- Missions -->
+        <div class="row">
+          <!-- Mars Mission -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div
+              class="text-center p-4 border border-danger rounded bg-dark h-100"
+            >
+              <h3 class="text-danger fw-bold mb-3">🔴 EXPLORE MARS</h3>
+              <p class="text-light fs-5 mb-4">
+                Collect mineral samples and study geological formations on the
+                Red Planet's surface.
+              </p>
+              <div class="row text-center mb-4">
+                <p class="text-light">
+                  Duration:
+                  <span class="text-white fw-bold">12 Earth Days</span>
+                </p>
+                <p class="text-light d-none d-md-block">
+                  Reward:
+                  <span class="text-warning fw-bold">2,500 Credits</span>
+                </p>
+              </div>
+              <button class="btn btn-danger btn-lg">
+                🚀 LAUNCH MARS MISSION
+              </button>
+            </div>
+          </div>
+          <!-- Saturn Mission -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div
+              class="text-center p-4 border border-warning rounded bg-dark h-100"
+            >
+              <h3 class="text-warning fw-bold mb-3">🪐 ORBIT SATURN</h3>
+              <p class="text-light fs-5 mb-4">
+                Capture high-resolution images of Saturn's rings and conduct
+                atmospheric analysis.
+              </p>
+              <div class="row text-center mb-4">
+                <p class="text-light">
+                  Duration: <span class="text-white fw-bold">8 Earth Days</span>
+                </p>
+                <p class="text-light d-none d-md-block">
+                  Reward:
+                  <span class="text-warning fw-bold">3,200 Credits</span>
+                </p>
+              </div>
+              <button class="btn btn-warning btn-lg">
+                🚀 LAUNCH SATURN MISSION
+              </button>
+            </div>
+          </div>
+          <!-- Asteroid Mission -->
+          <div class="col-12 col-md-6 col-lg-4 mb-4">
+            <div class="text-center p-4 border rounded bg-dark h-100">
+              <h3 class="text-light fw-bold mb-3">💎 ASTEROID BELT</h3>
+              <p class="text-light fs-5 mb-4">
+                Navigate through asteroid field to collect rare mineral samples
+                and avoid collisions.
+              </p>
+              <div class="row text-center mb-4">
+                <p class="text-light">
+                  Duration: <span class="text-white fw-bold">6 Earth Days</span>
+                </p>
+                <p class="text-light d-none d-md-block">
+                  Reward:
+                  <span class="text-warning fw-bold">4,100 Credits</span>
+                </p>
+              </div>
+              <button class="btn btn-lg btn-outline-light text-white">
+                💎 LAUNCH ASTEROID MISSION
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
